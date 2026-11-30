@@ -1,5 +1,5 @@
 {
-    "$schema": "https://schema.management.usgovcloudapi.net/schemas/0.1.2-preview/CreateUIDefinition.MultiVm.json#",
+    "$schema": "https://schema.management.azure.com/schemas/0.1.2-preview/CreateUIDefinition.MultiVm.json#",
     "contentVersion": "1.0.0.0",
     "metadata": {
         "comments": "STAT main deployment template, GCC High variant. Changes vs commercial: storage kind set to StorageV2, all default API endpoint parameters set to US Government values, AzureAuthorityHost parameter added and passed to the nested Function templates so azure-identity in the Function App authenticates against the US Government Entra tenant."
