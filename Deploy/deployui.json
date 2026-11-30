@@ -551,7 +551,6 @@
             "STATConnectorDisplayName": "[coalesce(steps('namingStep').customNaming.statConnectorDisplayName, 'STAT v2')]",
             "storageAccountType": "Standard_LRS",
             "FunctionPackage": "[coalesce(steps('additionalStep').advanced.functionPackage, 'https://github.com/R3-LLC/STAT-GCCH-Function/releases/download/v1.0.0-gcch/stat-gcch.zip')]",
-",
             "MSGraphEndpoint": "[coalesce(steps('apiStep').customApi.graphApi,'graph.microsoft.us')]",
             "M365Endpoint": "[coalesce(steps('apiStep').customApi.m365Api,'api-gov.security.microsoft.us')]",
             "MDEEndpoint": "[coalesce(steps('apiStep').customApi.mdeApi,'api-gov.securitycenter.microsoft.us')]",
